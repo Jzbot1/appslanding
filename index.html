@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Landing Page</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" xintegrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+
+    <!-- Google Fonts (Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <style>
+        /* Use a modern font stack with Inter as the primary font */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa; /* Light gray background for a subtle texture */
+        }
+
+        /* Custom Jumbotron styles for a more impactful look */
+        .jumbotron-custom {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 6rem 2rem;
+            border-radius: 1rem;
+        }
+
+        /* Styling for the feature cards */
+        .feature-card {
+            border: none;
+            border-radius: 0.75rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 20px rgba(0,0,0,0.15);
+        }
+
+        /* Style for the feature icons */
+        .feature-icon {
+            font-size: 3rem;
+            color: #667eea;
+        }
+
+        /* Footer styling */
+        .footer-custom {
+            background-color: #343a40;
+            color: #adb5bd;
+        }
+        
+        .footer-custom a {
+            color: #ffffff;
+            text-decoration: none;
+        }
+        
+        .footer-custom a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section with Responsive Navbar -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="#">MyApp</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Features</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Pricing</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="container" style="padding-top: 80px;">
+
+        <!-- Jumbotron Section -->
+        <section id="jumbotron" class="my-5">
+            <div class="jumbotron-custom text-center">
+                <h1 class="display-4 fw-bold">Discover the Future of Apps</h1>
+                <p class="lead my-4">A seamless and intuitive experience designed to elevate your productivity and streamline your workflow.</p>
+                <a class="btn btn-light btn-lg fw-bold" href="#" role="button">Get Started</a>
+                <a class="btn btn-outline-light btn-lg" href="#" role="button">Learn More</a>
+            </div>
+        </section>
+
+        <!-- Three-Card Grid Display Section -->
+        <section id="features" class="py-5">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Why Choose MyApp?</h2>
+                <p class="text-muted">We offer a unique set of features tailored for you.</p>
+            </div>
+            <div class="row text-center g-4">
+                <!-- Card 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card feature-card h-100 p-4">
+                         <!-- Bootstrap Icon: Speedometer -->
+                        <div class="feature-icon mb-3 mx-auto">
+                           <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" class="bi bi-speedometer2" viewBox="0 0 16 16">
+                             <path d="M8 4a.5.5 0 0 1 .5.5V6a.5.5 0 0 1-1 0V4.5A.5.5 0 0 1 8 4M3.732 5.732a.5.5 0 0 1 .707 0l.914.915a.5.5 0 1 1-.707.707l-.914-.915a.5.5 0 0 1 0-.707M12.268 5.732a.5.5 0 0 1 0 .707l-.914.915a.5.5 0 0 1-.707-.707l.914-.915a.5.5 0 0 1 .707 0m0 5.566a.5.5 0 1 1-.707.707l-.914-.915a.5.5 0 0 1 .707-.707l.914.915a.5.5 0 0 1 0 .707M4.44 11.298a.5.5 0 0 1-.707 0l-.914-.915a.5.5 0 0 1 .707-.707l.914.915a.5.5 0 0 1 0 .707"/>
+                             <path d="M8 16a8 8 0 1 0 0-16 8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0m-7.5 0a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 0 1h-2a.5.5 0 0 1-.5-.5m-2.5.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0"/>
+                           </svg>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">High Performance</h5>
+                            <p class="card-text text-muted">Optimized for speed and efficiency, ensuring a smooth and responsive user experience on any device.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card feature-card h-100 p-4">
+                        <!-- Bootstrap Icon: Shield -->
+                        <div class="feature-icon mb-3 mx-auto">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" class="bi bi-shield-check" viewBox="0 0 16 16">
+                                <path d="M5.338 1.59a61 61 0 0 0-2.837.856.48.48 0 0 0-.328.39c-.554 4.157.726 7.19 2.253 9.188a10.7 10.7 0 0 0 2.287 2.233c.346.244.652.42.893.533.12.057.218.095.293.118a.5.5 0 0 0 .101.025.5.5 0 0 0 .1-.025c.076-.023.174-.06.294-.118.24-.113.547-.29.893-.533a10.7 10.7 0 0 0 2.287-2.233c1.527-1.997 2.807-5.031 2.253-9.188a.48.48 0 0 0-.328-.39c-.95-1.025-2.209-1.845-3.962-2.132C10.554 1.137 9.25 1 8 1s-2.554.137-3.662.458a61 61 0 0 0-2.837.856"/>
+                                <path d="M10.854 5.146a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L7.5 7.793l2.646-2.647a.5.5 0 0 1 .708 0"/>
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Secure & Reliable</h5>
+                            <p class="card-text text-muted">Your data is protected with industry-leading security protocols, giving you peace of mind.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card feature-card h-100 p-4">
+                        <!-- Bootstrap Icon: Headset -->
+                        <div class="feature-icon mb-3 mx-auto">
+                           <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" class="bi bi-headset" viewBox="0 0 16 16">
+                                <path d="M8 1a5 5 0 0 0-5 5v1h1a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a6 6 0 1 1 12 0v6a2.5 2.5 0 0 1-2.5 2.5H9.366a1 1 0 0 1-.866.5h-1a1 1 0 1 1 0-2h1a1 1 0 0 1 .866.5H11.5A1.5 1.5 0 0 0 13 12h-1a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h1V6a5 5 0 0 0-5-5"/>
+                           </svg>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">24/7 Support</h5>
+                            <p class="card-text text-muted">Our dedicated support team is available around the clock to assist you with any questions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-custom pt-5 pb-4">
+        <div class="container text-center text-md-start">
+            <div class="row">
+                <!-- Company Info Column -->
+                <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+                    <h6 class="text-uppercase fw-bold mb-4">MyApp</h6>
+                    <p>
+                        Innovating the way you work. Our mission is to provide tools that are powerful, yet easy to use.
+                    </p>
+                </div>
+
+                <!-- Links Column -->
+                <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+                    <h6 class="text-uppercase fw-bold mb-4">Products</h6>
+                    <p><a href="#!" class="text-reset">Features</a></p>
+                    <p><a href="#!" class="text-reset">Integrations</a></p>
+                    <p><a href="#!" class="text-reset">Pricing</a></p>
+                    <p><a href="#!" class="text-reset">API</a></p>
+                </div>
+
+                <!-- Useful Links Column -->
+                <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+                    <h6 class="text-uppercase fw-bold mb-4">Useful Links</h6>
+                    <p><a href="#!" class="text-reset">Your Account</a></p>
+                    <p><a href="#!" class="text-reset">Help Center</a></p>
+                    <p><a href="#!" class="text-reset">Terms of Service</a></p>
+                    <p><a href="#!" class="text-reset">Privacy Policy</a></p>
+                </div>
+
+                <!-- Contact Column -->
+                <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+                    <h6 class="text-uppercase fw-bold mb-4">Contact</h6>
+                    <p>New York, NY 10012, US</p>
+                    <p>info@myapp.com</p>
+                    <p>+ 8730063275</p>
+                </div>
+            </div>
+        </div>
+        <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+            © 2023 Copyright:
+            <a class="text-reset fw-bold" href="#">test app landing</a>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" xintegrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+</body>
+</html>
